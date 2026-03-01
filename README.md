@@ -1,1 +1,1 @@
-Student pilot in a 152, lazy pianist and cellist in my school's orchestra. I code random games or flight sim tools I never finish.
+Student pilot in a Cessna 152, mediocre composer and pianist and cellist in my school's orchestra. I code random games or flight sim tools.
